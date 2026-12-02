@@ -1,0 +1,15 @@
+# No data, results or binaries: the Linde et al anxiety NMA data are confidential.
+*.RDS
+*.rds
+*.RData
+*.rda
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.txt
+*.png
+*.pdf
+*.o
+*.so
+*.log
